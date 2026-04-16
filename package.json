@@ -1,0 +1,30 @@
+{
+  "name": "translation-dashboard-app",
+  "version": "1.0.0",
+  "description": "Translation dashboard app",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "node server/index.js",
+    "db:init": "node server/initDb.js",
+    "import:jobs": "node server/importJobs.js",
+    "build:client": "npm --prefix client run build",
+    "build": "npm run build:client",
+    "start": "node server/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "bcryptjs": "^3.0.3",
+    "connect-pg-simple": "^10.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "multer": "^2.1.1",
+    "pg": "^8.20.0"
+  }
+}
